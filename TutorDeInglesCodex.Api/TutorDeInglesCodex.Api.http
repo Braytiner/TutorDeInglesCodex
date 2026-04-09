@@ -1,0 +1,6 @@
+@TutorDeInglesCodex.Api_HostAddress = http://localhost:5030
+
+GET {{TutorDeInglesCodex.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

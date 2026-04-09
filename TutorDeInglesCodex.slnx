@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TutorDeInglesCodex.Api/TutorDeInglesCodex.Api.csproj" Id="51177ff9-2387-431c-a264-a45fae937a88" />
+  <Project Path="TutorDeInglesCodex.Aplicacao/TutorDeInglesCodex.Aplicacao.csproj" Id="29db08bb-4d81-4616-aa9c-fc59eebbe885" />
+  <Project Path="TutorDeInglesCodex.Dominio/TutorDeInglesCodex.Dominio.csproj" Id="f55b4981-68e0-4d4c-a977-0f6d6c2eb84a" />
+  <Project Path="TutorDeInglesCodex.Infraestrutura/TutorDeInglesCodex.Infraestrutura.csproj" Id="add248e9-a05b-4422-afbc-9473778ee148" />
+</Solution>
